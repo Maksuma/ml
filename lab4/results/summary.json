@@ -1,0 +1,551 @@
+{
+  "sklearn": "1.9.1",
+  "features": [
+    "AF3",
+    "F7",
+    "F3",
+    "FC5",
+    "T7",
+    "P7",
+    "O1",
+    "O2",
+    "P8",
+    "T8",
+    "FC6",
+    "F4",
+    "F8",
+    "AF4"
+  ],
+  "counts": {
+    "train": [
+      3490,
+      5498
+    ],
+    "val": [
+      2051,
+      945
+    ],
+    "test": [
+      2716,
+      280
+    ]
+  },
+  "label_changes": [
+    13,
+    2,
+    8
+  ],
+  "raw_mlp_val": {
+    "accuracy": 0.5230307076101469,
+    "balanced_accuracy": 0.42623291258103546,
+    "matrix": [
+      [
+        1412,
+        639
+      ],
+      [
+        790,
+        155
+      ]
+    ]
+  },
+  "raw_mlp_warning": false,
+  "train_min": [
+    4197.95,
+    3797.95,
+    1040.0,
+    3733.85,
+    4304.62,
+    4566.15,
+    4026.15,
+    4567.18,
+    1357.95,
+    4152.82,
+    3273.33,
+    3091.28,
+    276.41,
+    4205.64
+  ],
+  "train_max": [
+    7222.05,
+    4156.92,
+    4316.92,
+    4191.28,
+    6040.51,
+    362564.0,
+    6350.26,
+    5361.54,
+    4262.56,
+    6215.38,
+    4331.28,
+    4367.69,
+    4833.85,
+    715897.0
+  ],
+  "train_clip_lower": [
+    4202.56,
+    3912.80661,
+    4214.35337,
+    4062.56,
+    4310.763370000001,
+    4569.74,
+    4029.23,
+    4573.85,
+    4156.91337,
+    4165.64,
+    4109.20335,
+    4214.35337,
+    4453.82322,
+    4223.58337
+  ],
+  "train_clip_upper": [
+    4481.553260000001,
+    4148.746650000002,
+    4312.82,
+    4184.62,
+    4366.15,
+    4644.106760000001,
+    4125.156650000002,
+    4653.33676,
+    4248.72,
+    4284.6332600000005,
+    4310.783260000001,
+    4353.33,
+    4798.9767600000005,
+    4551.803390000001
+  ],
+  "perceptron_best": {
+    "params": {
+      "eta0": 0.001,
+      "penalty": "l1",
+      "alpha": 0.1
+    },
+    "mean": 0.6845794392523364,
+    "std": 0.0,
+    "balanced": 0.5,
+    "runs": [
+      {
+        "seed": 0,
+        "accuracy": 0.6845794392523364,
+        "balanced_accuracy": 0.5,
+        "iterations": 6,
+        "convergence_warning": false
+      },
+      {
+        "seed": 1,
+        "accuracy": 0.6845794392523364,
+        "balanced_accuracy": 0.5,
+        "iterations": 6,
+        "convergence_warning": false
+      },
+      {
+        "seed": 2,
+        "accuracy": 0.6845794392523364,
+        "balanced_accuracy": 0.5,
+        "iterations": 6,
+        "convergence_warning": false
+      }
+    ]
+  },
+  "perceptron_no_penalty_best": {
+    "params": {
+      "eta0": 0.1,
+      "penalty": null
+    },
+    "mean": 0.3778371161548732,
+    "std": 0.029045751083267013,
+    "balanced": 0.4320313487548983,
+    "runs": [
+      {
+        "seed": 0,
+        "accuracy": 0.35847797062750336,
+        "balanced_accuracy": 0.3662495259764884,
+        "iterations": 8,
+        "convergence_warning": false
+      },
+      {
+        "seed": 1,
+        "accuracy": 0.4188918558077437,
+        "balanced_accuracy": 0.48512739946187045,
+        "iterations": 8,
+        "convergence_warning": false
+      },
+      {
+        "seed": 2,
+        "accuracy": 0.3561415220293725,
+        "balanced_accuracy": 0.44471712082633585,
+        "iterations": 12,
+        "convergence_warning": false
+      }
+    ]
+  },
+  "mlp_best": {
+    "params": {
+      "solver": "sgd",
+      "learning_rate_init": 0.1,
+      "alpha": 0.001
+    },
+    "mean": 0.4032042723631508,
+    "std": 0.02329922859542592,
+    "balanced": 0.5089537774406944,
+    "runs": [
+      {
+        "seed": 0,
+        "accuracy": 0.4289052069425901,
+        "balanced_accuracy": 0.4921555880600249,
+        "iterations": 94,
+        "convergence_warning": false
+      },
+      {
+        "seed": 1,
+        "accuracy": 0.3724966622162884,
+        "balanced_accuracy": 0.49346840746158155,
+        "iterations": 103,
+        "convergence_warning": false
+      },
+      {
+        "seed": 2,
+        "accuracy": 0.4082109479305741,
+        "balanced_accuracy": 0.5412373368004767,
+        "iterations": 119,
+        "convergence_warning": false
+      }
+    ]
+  },
+  "mlp_best_by_solver": {
+    "sgd": {
+      "params": {
+        "solver": "sgd",
+        "learning_rate_init": 0.1,
+        "alpha": 0.001
+      },
+      "mean": 0.4032042723631508,
+      "std": 0.02329922859542592,
+      "balanced": 0.5089537774406944,
+      "runs": [
+        {
+          "seed": 0,
+          "accuracy": 0.4289052069425901,
+          "balanced_accuracy": 0.4921555880600249,
+          "iterations": 94,
+          "convergence_warning": false
+        },
+        {
+          "seed": 1,
+          "accuracy": 0.3724966622162884,
+          "balanced_accuracy": 0.49346840746158155,
+          "iterations": 103,
+          "convergence_warning": false
+        },
+        {
+          "seed": 2,
+          "accuracy": 0.4082109479305741,
+          "balanced_accuracy": 0.5412373368004767,
+          "iterations": 119,
+          "convergence_warning": false
+        }
+      ]
+    },
+    "adam": {
+      "params": {
+        "solver": "adam",
+        "learning_rate_init": 0.01,
+        "alpha": 0.001
+      },
+      "mean": 0.3974187805963507,
+      "std": 0.023075543988755515,
+      "balanced": 0.5352571163720198,
+      "runs": [
+        {
+          "seed": 0,
+          "accuracy": 0.42990654205607476,
+          "balanced_accuracy": 0.5630749228018853,
+          "iterations": 154,
+          "convergence_warning": false
+        },
+        {
+          "seed": 1,
+          "accuracy": 0.38384512683578104,
+          "balanced_accuracy": 0.515737580583997,
+          "iterations": 116,
+          "convergence_warning": false
+        },
+        {
+          "seed": 2,
+          "accuracy": 0.37850467289719625,
+          "balanced_accuracy": 0.5269588457301768,
+          "iterations": 142,
+          "convergence_warning": false
+        }
+      ]
+    },
+    "lbfgs": {
+      "params": {
+        "solver": "lbfgs",
+        "alpha": 0.1
+      },
+      "mean": 0.3947485536270583,
+      "std": 0.03295722220730408,
+      "balanced": 0.5207528998200216,
+      "runs": [
+        {
+          "seed": 0,
+          "accuracy": 0.44125500667556744,
+          "balanced_accuracy": 0.5656572223125125,
+          "iterations": 300,
+          "convergence_warning": true
+        },
+        {
+          "seed": 1,
+          "accuracy": 0.36882510013351133,
+          "balanced_accuracy": 0.4816566444552792,
+          "iterations": 300,
+          "convergence_warning": true
+        },
+        {
+          "seed": 2,
+          "accuracy": 0.3741655540720961,
+          "balanced_accuracy": 0.514944832692273,
+          "iterations": 300,
+          "convergence_warning": true
+        }
+      ]
+    }
+  },
+  "grid_warnings": {
+    "perceptron": 0,
+    "mlp": 71
+  },
+  "final": {
+    "dummy": {
+      "train": {
+        "accuracy": 0.611704494882065,
+        "balanced_accuracy": 0.5,
+        "matrix": [
+          [
+            0,
+            3490
+          ],
+          [
+            0,
+            5498
+          ]
+        ]
+      },
+      "val": {
+        "accuracy": 0.31542056074766356,
+        "balanced_accuracy": 0.5,
+        "matrix": [
+          [
+            0,
+            2051
+          ],
+          [
+            0,
+            945
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.09345794392523364,
+        "balanced_accuracy": 0.5,
+        "matrix": [
+          [
+            0,
+            2716
+          ],
+          [
+            0,
+            280
+          ]
+        ]
+      },
+      "iterations": null,
+      "convergence_warning": false
+    },
+    "perceptron_base": {
+      "train": {
+        "accuracy": 0.6475300400534045,
+        "balanced_accuracy": 0.6291181685239019,
+        "matrix": [
+          [
+            1908,
+            1582
+          ],
+          [
+            1586,
+            3912
+          ]
+        ]
+      },
+      "val": {
+        "accuracy": 0.3835113484646195,
+        "balanced_accuracy": 0.5269064774184228,
+        "matrix": [
+          [
+            284,
+            1767
+          ],
+          [
+            80,
+            865
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.2623497997329773,
+        "balanced_accuracy": 0.5739322533136966,
+        "matrix": [
+          [
+            518,
+            2198
+          ],
+          [
+            12,
+            268
+          ]
+        ]
+      },
+      "iterations": 12,
+      "convergence_warning": false
+    },
+    "mlp_base": {
+      "train": {
+        "accuracy": 0.9717400979083222,
+        "balanced_accuracy": 0.9702031788584753,
+        "matrix": [
+          [
+            3362,
+            128
+          ],
+          [
+            126,
+            5372
+          ]
+        ]
+      },
+      "val": {
+        "accuracy": 0.3815086782376502,
+        "balanced_accuracy": 0.5171695830398902,
+        "matrix": [
+          [
+            307,
+            1744
+          ],
+          [
+            109,
+            836
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.41255006675567424,
+        "balanced_accuracy": 0.5766936671575846,
+        "matrix": [
+          [
+            1018,
+            1698
+          ],
+          [
+            62,
+            218
+          ]
+        ]
+      },
+      "iterations": 300,
+      "convergence_warning": true
+    },
+    "perceptron_tuned": {
+      "train": {
+        "accuracy": 0.38829550511793504,
+        "balanced_accuracy": 0.5,
+        "matrix": [
+          [
+            3490,
+            0
+          ],
+          [
+            5498,
+            0
+          ]
+        ]
+      },
+      "val": {
+        "accuracy": 0.6845794392523364,
+        "balanced_accuracy": 0.5,
+        "matrix": [
+          [
+            2051,
+            0
+          ],
+          [
+            945,
+            0
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9065420560747663,
+        "balanced_accuracy": 0.5,
+        "matrix": [
+          [
+            2716,
+            0
+          ],
+          [
+            280,
+            0
+          ]
+        ]
+      },
+      "iterations": 6,
+      "convergence_warning": false
+    },
+    "mlp_tuned": {
+      "train": {
+        "accuracy": 0.9817534490431686,
+        "balanced_accuracy": 0.9783879733291918,
+        "matrix": [
+          [
+            3362,
+            128
+          ],
+          [
+            36,
+            5462
+          ]
+        ]
+      },
+      "val": {
+        "accuracy": 0.4088785046728972,
+        "balanced_accuracy": 0.5337360275926829,
+        "matrix": [
+          [
+            401,
+            1650
+          ],
+          [
+            121,
+            824
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.3538050734312417,
+        "balanced_accuracy": 0.5106590574374079,
+        "matrix": [
+          [
+            863,
+            1853
+          ],
+          [
+            83,
+            197
+          ]
+        ]
+      },
+      "iterations": 159,
+      "convergence_warning": false
+    }
+  }
+}
